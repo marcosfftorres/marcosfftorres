@@ -47,7 +47,7 @@ Indie idle game built as a personal sandbox for game loops, state progression, a
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marcos-torres-a209b5376/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/marcosfftorres/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:marcosfefe2002@gmail.com">Email</a>
 </p>
